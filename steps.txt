@@ -1,0 +1,5 @@
+1. docker build -t docker-testapp .
+
+OR
+
+1. docker-compose -f mongodb.yaml up -d
